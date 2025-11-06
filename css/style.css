@@ -1,0 +1,49 @@
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #ffffff;
+}
+
+/* HERO */
+.hero-section {
+  background: linear-gradient(180deg, #f5f4ff 0%, #ffffff 100%);
+  overflow: hidden;
+}
+
+.hero-illustration {
+  max-width: 420px;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+/* CARDS */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* BUTTONS */
+.btn-primary {
+  background-color: #6c63ff;
+  border-color: #6c63ff;
+}
+
+.btn-primary:hover {
+  background-color: #5a55e0;
+  border-color: #5a55e0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 1.9rem;
+  }
+}
